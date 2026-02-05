@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f0f0f0;
+}
+
+.cv {
+  width: 900px;
+  margin: 20px auto;
+  background: white;
+}
+
+.header {
+  background: #2f6f9f;
+  padding: 18px 25px;
+}
+
+.nombre {
+    padding: 18px 25px;
+  margin: 0;
+  color: #2f6f9f;
+  font-size: 27px;
+  font-weight: bold;
+}
+
+.content {
+  display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 32%;
+  background: #eef3f7;
+  padding: 20px;
+}
+
+.photo {
+  width: 100%;
+  margin-bottom: 0px;
+}
+
+.sidebar h3 {
+  color: #2f6f9f;
+  font-size: 16px;
+  border-bottom: 2px solid #2f6f9f;
+  padding-bottom: 0px;
+}
+
+.data p {
+  font-size: 12px;
+  margin-bottom: 0px;
+}
+
+.data strong {
+  color: #2f6f9f;
+}
+
+/* Main */
+.main {
+  width: 68%;
+  padding: 25px;
+}
+
+section {
+  margin-bottom: 25px;
+}
+
+h2 {
+  color: #2f6f9f;
+  font-size: 18px;
+  border-bottom: 2px solid #2f6f9f;
+  padding-bottom: 5px;
+}
+
+p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.education {
+  margin-bottom: 15px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.row span {
+  color: #2f6f9f;
+}
+
+/* Skills */
+.skills {
+  list-style: none;
+  padding: 0;
+  column-count: 2;
+}
+
+.skills li {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+/* Idiomas */
+.language {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dots span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+  background: #cfd8dc;
+  margin-left: 4px;
+}
+
+.dots .on {
+  background: #2f6f9f;
+}
+
+.footer {
+  background: #2f6f9f;
+  padding: 18px 25px;
+}
+
+@page {
+  size: A4;
+  margin: 5mm;
+}
+
+@media print {
+  body {
+    background: white;
+  }
+
+  .cv {
+    width: 100%;
+    margin: 0;
+    box-shadow: none;
+  }
+}
+
+@media print {
+  .header {
+    padding: 14px 20px;
+  }
+
+  .footer {
+    height: 14px;
+  }
+}
