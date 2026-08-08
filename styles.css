@@ -132,6 +132,14 @@ p {
   padding: 18px 25px;
 }
 
+/* Experiencias Relevantes */
+
+.relevantExperiences {
+  list-style: none;
+  padding: 0;
+  column-count: 2;
+}
+
 @page {
   size: A4;
   margin: 5mm;
